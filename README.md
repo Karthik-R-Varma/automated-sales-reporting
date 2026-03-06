@@ -44,7 +44,30 @@ Chart Generation
 Automated PDF Business Report
 
 ```
+## System Workflow
 
+```
+Sales Data CSV
+      │
+      ▼
+Data Validation & Cleaning
+      │
+      ▼
+KPI Computation
+      │
+      ▼
+Performance Monitoring
+      │
+      ▼
+Anomaly Detection
+      │
+      ▼
+Chart Generation
+      │
+      ▼
+Automated PDF Business Report
+
+```
 
 ---
 
