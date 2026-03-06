@@ -116,13 +116,17 @@ automated-sales-reporting/
 
 ## Example Outputs
 
-Revenue Trend Chart:
+### Revenue Trend Chart
 
-*(Insert screenshot here later if desired)*
+![Revenue Trend](reports/revenue_trend.png)
 
-Region Performance Chart:
+### Region Performance Chart
 
-*(Insert screenshot here later if desired)*
+![Region Revenue](reports/region_revenue.png)
+
+### Generated PDF Report
+
+[sales_performance_report.pdf](reports/sales_performance_report.pdf)
 
 ---
 
